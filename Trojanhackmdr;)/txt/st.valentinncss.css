@@ -1,0 +1,67 @@
+body {
+            font-family: Arial, sans-serif;
+            background-color: #f5d7e6;
+            display: flex;
+            border: 8px solid #631111;
+            justify-content: center;
+            min-height: 900px;
+            align-items: flex-start;
+            
+        }
+
+        h1 
+        {
+            color: #631111;
+        }
+        div {
+            background-color: #fff0f6;
+            padding: 45px;
+            border-radius: 4px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 50 px ;
+        }
+
+        #Oui
+        {
+            background-color: #2e9e3d;
+            color: white;
+            border: solid 2px white;
+            align-self: center;
+            width: 100px;
+            height: 40px;
+            font-size: 16px;
+            
+            
+            
+        }
+        #valentineImage
+        {
+            border: 4px solid #631111;
+            align-self: center;
+        }
+        #break
+        {
+            flex-basis: 100%;
+            height: 0;
+        }
+        #Non
+        {
+            background-color: #ff4d6d;
+            color: white;
+            border: solid 2px white;
+            width: 100px;
+            height: 40px;
+            font-size: 16px;
+            
+            
+                
+        }
+
+            p {
+                font-size: 16px;
+                line-height: 1.5;
+            }
